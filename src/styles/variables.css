@@ -1,0 +1,19 @@
+:root {
+  --navy: #002DB3;
+  --navy-700: #00208A;
+  --navy-900: #001257;
+  --gold: #D4AF37;
+  --teal: #006D77;
+  --salmon: #E9967A;
+  --bg: #FFFFFF;
+  --bg-soft: #F5F5F7;
+  --bg-alt: #E5E7EB;
+  --text: #212529;
+  --text-muted: #6B7280;
+  --success: #4CAF50;
+  --info: #2196F3;
+  --warning: #FF9800;
+  --font-display: 'Sora', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --container: 1160px;
+}
