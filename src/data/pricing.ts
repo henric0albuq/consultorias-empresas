@@ -1,7 +1,7 @@
 export const pricing = {
   eyebrow: 'CONSULTORIA EMPRESARIAL',
-  title: 'Consultorias Empresariais',
-  amount: 'R$ 320',
+  title: 'Diagnóstico & Direcionamento',
+  amount: 'R$ 247',
   unit: '/hora',
   items: [
     'Planejamento Estratégico',
