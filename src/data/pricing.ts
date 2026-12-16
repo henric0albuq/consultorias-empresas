@@ -4,12 +4,12 @@ export const pricing = {
   amount: 'R$ 247',
   unit: '/hora',
   items: [
-    'Planejamento Estratégico',
-    'Gestão de Riscos',
-    'Diagnósticos Gerenciais (Matriz SWOT, relatórios de feedback e planos de ação)',
-    'Acompanhamento de Indicadores',
-    'Prospecção Ativa B2B (SDR)',
-    'Estruturação e Operação Comercial',
+    'Diagnóstico prático do negócio (SWOT, gargalos e plano de ação)',
+    'Organização de indicadores e rotina de gestão',
+    'Direcionamento comercial e prospecção de clientes (B2B / SDR)',
+    'Alinhamento de metas e prevenção de riscos no dia a dia',
+    'Clareza para organizar processos e rotinas da empresa',
+    'Acompanhamento prático alinhado á realidade do seu negócio',
   ],
   note: 'Para empresas que precisam entender melhor seus números e decidir com mais segurança.',
 }
